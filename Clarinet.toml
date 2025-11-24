@@ -1,0 +1,23 @@
+[project]
+name = "polaris-dominion-vault-contracts"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/polaris-dominion-vault-contracts/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.polaris-dominion-vault-contracts]
+path = "contracts/polaris-dominion-vault-contracts.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
